@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "criticality": 0.4695581920164415,
+    "stockout_risk": 0.022159574462955092,
+    "irreplaceability": 0.05241590573263464,
+    "cold_chain": 0.15448215335901413,
+    "population_impact": 0.2966918786268672,
+    "local_manufacturing": 0.004692295802087363
+  },
+  "validation_mean_reward": -8.778523895196553,
+  "n_candidates": 303,
+  "n_validation_episodes": 20
+}
